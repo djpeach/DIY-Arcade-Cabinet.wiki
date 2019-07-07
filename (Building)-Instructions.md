@@ -51,4 +51,8 @@ Now that you have cut out the side panels, use one of them as the guid to puttin
 
 ## Wire up the control panel
 
+If you did not already, cut the holes for the control panel. It should look like the below image:
+
+**TODO: add control panel holes picture after dad's build**
+
 Congrats, you have the frame of the cabinet together, now it is time to wire up the control panel. So get your wires, your spade connectors, your buttons, your joysticks, your wire cutters, strippers, and crimpers, and lets get to it.
