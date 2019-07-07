@@ -39,20 +39,47 @@ The next part of cutting is to use your saws (table, circular, jigsaw) to cut ou
 
 The next cut you will want to do is to cut out a hole with the jigsaw for the monitor. Make this hole big enough for the monitor, only and not the edge of the monitor. Notice in the finished picture, you cannot see the entire monitor bezel.
 
-## Putting the boards together. 
+## Build control panel
 
-> You don't have to, but you may wish to cut the holes for the control panel before assembling it.
+The last cut (for now) you will want to do is the control panel. Go ahead and sketch out where you would like your buttons and joysticks (or use my diagram), and then drill out the holes.
 
-Now that you have cut out the side panels, use one of them as the guid to putting the rest of your pieces together. I laid one side panel face-down and stood all the other pieces on top of it, making sure they would all fit together, and making trim/angle adjustments where necessary. Once they would all fit together, I nailed them all together. I put wood glue in between each layer, and then used the nail gun (you could also use a hammer or a drill bit and screws) to attach them all. The finished product at this point should look like the below image: 
+**TODO: add diagram**
 
-![IMG_2999](https://user-images.githubusercontent.com/31779571/60775105-ffbf5a00-a0eb-11e9-9576-b6e3d5b5e5c8.JPG)
+Next, add the joysticks by putting the tops through the bottom of the panel and screwing their boxes to the underside of the panel. **Be sure your screws are short enough to not poke through the panel**
+
+Now it is time to add the buttons. Put each button through the top of the panel, then add its screw-on ring to the bottom, securing it. Lastly, attach a click-switch to each button, with the click part facing up to the button and make sure it clicks when pressed. 
+
+**TODO: add finished control panel image**
+
+## Assemble the frame 
+
+Now that you have cut out the side panels and built the control panel, use one of the side panels as the guid to put the rest of your pieces together. I laid one side panel face-down and stood all the other pieces on top of it, making sure they would all fit together, and making trim/angle adjustments where necessary. Once they would all fit together, I nailed them all together. I put wood glue in between each layer, and then used the nail gun (you could also use a hammer or a drill bit and screws) to attach them all. The finished product at this point should look like the below image: 
+
+**TODO: add image of frame assembled**
 
 > You will notice I added spacer/braces, and corner pieces to nail to. You will most likely want to do this too, to make the frame stronger.
 
 ## Wire up the control panel
 
-If you did not already, cut the holes for the control panel. It should look like the below image:
-
-**TODO: add control panel holes picture after dad's build**
-
 Congrats, you have the frame of the cabinet together, now it is time to wire up the control panel. So get your wires, your spade connectors, your buttons, your joysticks, your wire cutters, strippers, and crimpers, and lets get to it.
+
+### I-PAC board explanation.
+
+Your I-PAC board is built for two people, with identical controls on either side of it. Generally, you will want to mirror your controls for player one and two. The board is programmable, so don't worry too much about which exact terminal you wire to, but be aware that you will be programming the board in a bit to align the button presses with normal keyboard keystrokes.
+
+Now for the wiring. Start by cutting out strips of wires for each of your controls. I tried to color coordinate my wires to their purpose, and if you wish to do the same go ahead. I did green for P1 joystick, white for P1 buttons, blue for P2 joystick, and yellow for P2 buttons. I used red for control buttons (we will add these later), and black for ground. Regardless if you color code or not, you will need the a wire for each joystick direction (4 directions x 2 joysticks = 8 wires). You will also need a wire for each button (5-6 buttons x 2 players = 10-12 wires). You will also need a ground wire for each player, plus extra for control buttons in the future (10-12 buttons + 8 joystick wires + 3 control buttons = 21-23 ground wires). 
+
+> The following is just estimations, and really you just need to make sure each wire is long enough to reach from its control to the I-PAC board.
+
+Make two ground wires longer, about 10 inches (these will connect to the board), and all the other ground wires about 2 inches long. All the other colored wires will need to be anywhere from 4-10 inches long, depending on how far they need to reach. As you cut each wire, strip a bit off each end. Then insert one end into a female spade connector and crimp the entrance. You can then attach that part to the necessary control, and the other end can slide into the I-PAC board, and you can screw the terminal down to lock the wire in place. 
+
+The ground wires will need to be daisy chained to each control. I had a daisy chain for each side of the board. In order to do this insert the first ground wire into the board as normal, then insert its other end, and the end of the next ground wire, into a female spade connector. Once the spade connector has both ends firmly in it, crimp the entrance and repeat to the next end. Do this until you have enough female connectors for all the controls.
+
+> See the images below to see how to connect the spade connectors to the controls
+
+**TODO: add diagram images of spade connectors to the controls**
+
+Continue until each control is wired up to the I-PAC board. 
+
+## Program the I-PAC board
+
