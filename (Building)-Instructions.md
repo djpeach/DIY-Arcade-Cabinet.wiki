@@ -83,3 +83,29 @@ Continue until each control is wired up to the I-PAC board.
 
 ## Program the I-PAC board
 
+* program board
+* make adjustments
+
+## Attach the side panels
+
+* cut out holes for controls
+* add controls and wires
+* attach 1 side panel
+* Cut out door for later
+* attach the second panel
+* attach wires and program them on the board
+
+## Add the monitor
+
+* add bottom brace
+* add frame, with front longer and then shave it off till snug
+* bolt on the frame with monitor inside
+
+## Attach the door
+
+* add hinges and make sure it can close
+* add a latch/handle of some sort
+
+## Time to add the pi!
+
+* go to instructions for programming the cabinet
