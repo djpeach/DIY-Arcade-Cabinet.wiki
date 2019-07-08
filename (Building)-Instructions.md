@@ -91,6 +91,7 @@ Continue until each control is wired up to the I-PAC board.
 * cut out holes for controls
 * add controls and wires
 * attach 1 side panel
+* if audio, attach speakers now
 * Cut out door for later
 * attach the second panel
 * attach wires and program them on the board
@@ -109,3 +110,10 @@ Continue until each control is wired up to the I-PAC board.
 ## Time to add the pi!
 
 * go to instructions for programming the cabinet
+* after the pi is added, add any extra components
+
+## Extra components
+
+* power switch
+* ethernet/usb outlets
+* controller outlet
