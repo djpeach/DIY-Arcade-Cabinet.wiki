@@ -81,20 +81,19 @@ The ground wires will need to be daisy chained to each control. I had a daisy ch
 
 Continue until each control is wired up to the I-PAC board. 
 
-## Program the I-PAC board
-
-* program board
-* make adjustments
-
 ## Attach the side panels
 
-* cut out holes for controls
-* add controls and wires
-* attach 1 side panel
-* if audio, attach speakers now
-* Cut out door for later
-* attach the second panel
-* attach wires and program them on the board
+The first thing you will want to do is decide how many and what controls you want on the side panels. A basic setup might call for a quit/esc button on one side, and a player1 and a player2 button on the other side. You can adjust this however you want. Once you decide, go ahead and drill the holes for your controls.
+
+Now you can put the controls in the holes in the same way we did for the control panel. Connect the control wires and ground wires. Now, attach your first side panel. Just line it up and use a nail gun, nails, or screws to secure it. 
+
+Next, if you are going to be adding speakers, slide those in the upper compartment now, before the second panel is added. Otherwise you will have difficulty getting the speakers in there later. Either way, you can now attach the second panel and connect the wires to the I-PAC board.
+
+## Program the I-PAC board
+
+Now that all our controls are wired up to the board, we can program the board and tell it what keys to simulate when a button is pressed. How the I-PAC board works, is that if your red button is wired to the **p1 1** terminal, you will use a special program to tell the board what key press to send to the computer when the red button is pressed. For example, you could tell it to send a **'W'** key press when the joystick is pressed up. And so on. 
+
+So in order to do this, (download the WinIPAC progam)[http://www.ultimarc.com/winipacv2setup.exe]. You will need to do so on a Windows computer, as that is all they support for now. So once you install the program, just plug the I-PAC board into your computer, and start the program. It will now present you with a program that visualizes your board and allows you to totally customize the controls you wish to use. (Check out their docs)[http://www.ultimarc.com/winipacv2.html] for full instructions.
 
 ## Add the monitor
 
