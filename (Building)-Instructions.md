@@ -93,7 +93,7 @@ Next, if you are going to be adding speakers, slide those in the upper compartme
 
 Now that all our controls are wired up to the board, we can program the board and tell it what keys to simulate when a button is pressed. How the I-PAC board works, is that if your red button is wired to the **p1 1** terminal, you will use a special program to tell the board what key press to send to the computer when the red button is pressed. For example, you could tell it to send a **'W'** key press when the joystick is pressed up. And so on. 
 
-So in order to do this, (download the WinIPAC progam)[http://www.ultimarc.com/winipacv2setup.exe]. You will need to do so on a Windows computer, as that is all they support for now. So once you install the program, just plug the I-PAC board into your computer, and start the program. It will now present you with a program that visualizes your board and allows you to totally customize the controls you wish to use. (Check out their docs)[http://www.ultimarc.com/winipacv2.html] for full instructions.
+So in order to do this, [download the WinIPAC progam](http://www.ultimarc.com/winipacv2setup.exe). You will need to do so on a Windows computer, as that is all they support for now. So once you install the program, just plug the I-PAC board into your computer, and start the program. It will now present you with a program that visualizes your board and allows you to totally customize the controls you wish to use. [Check out their docs](http://www.ultimarc.com/winipacv2.html) for full instructions.
 
 ## Add the monitor
 
