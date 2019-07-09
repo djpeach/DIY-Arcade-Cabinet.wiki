@@ -87,6 +87,8 @@ The first thing you will want to do is decide how many and what controls you wan
 
 Now you can put the controls in the holes in the same way we did for the control panel. Connect the control wires and ground wires. Now, attach your first side panel. Just line it up and use a nail gun, nails, or screws to secure it. 
 
+**Now before you add the second panel**, you may wish to do 1 or 2 things. First go ahead and cut out a large portion of your back panel to use as a door later. You will add hinges and some sort of latch once the other panel is put together.
+
 Next, if you are going to be adding speakers, slide those in the upper compartment now, before the second panel is added. Otherwise you will have difficulty getting the speakers in there later. Either way, you can now attach the second panel and connect the wires to the I-PAC board.
 
 ## Program the I-PAC board
@@ -97,22 +99,21 @@ So in order to do this, [download the WinIPAC progam](http://www.ultimarc.com/wi
 
 ## Add the monitor
 
-* add bottom brace
-* add frame, with front longer and then shave it off till snug
-* bolt on the frame with monitor inside
+The next step is to add a monitor to your cabinet. You first want to add a 17 inch long strip to the bottom of the monitor hole for the monitor to sit on. Then you will build a back brace to hold the monitor in. Start with a 15 inch long strip of wood, and place it on top of your monitor while it is face-down. Then measure and add two braces to that strip. It should all fit so that the monitor is snug in the brace. Once you have this, attach the pieces, and put the monitor and brace in the cabinet.
 
 ## Attach the door
 
-* add hinges and make sure it can close
-* add a latch/handle of some sort
+Now we will add that panel we cut off the back on as a door. Add hinges and a latch of some sort and put it back on the back. You may need to shave it down a bit in order to swing freely. 
 
 ## Time to add the pi!
 
-* go to instructions for programming the cabinet
-* after the pi is added, add any extra components
+Congratulations! It's been a lot, but you now have the cabinet built. Now for the programming. Go to the instructions on that in order to add your Raspberry Pi and add the software to make your program happen!
+
+Once you do that, come back here to add any additional components you may want.
 
 ## Extra components
 
 * power switch
 * ethernet/usb outlets
 * controller outlet
+* Speakers
