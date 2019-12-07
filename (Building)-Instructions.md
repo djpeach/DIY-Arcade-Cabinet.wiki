@@ -2,7 +2,7 @@
 
 ## Buy the parts
 
-Ok so first things, first, time to cough up the cash and get all your parts. Below is a list of components you will need. You can either buy them, or if you have it already, congrats on saving money! If appropriate, I will list a cheaper place to get the part if you can do it. Otherwise, Amazon is your friend. 
+Ok so first things, first, time to cough up the cash and get all your parts. Below is a list of components you will need. You can either buy them, or if you have them already, congrats on saving money! If appropriate, I will list a cheaper place to get the part if you can do it. Otherwise, Amazon is your friend. 
 
 It is best to order all the parts now, so they can get to your house as soon as possible and you can start building. 
 
@@ -10,7 +10,7 @@ If you would like to support me (this is quite some effort to write this guide),
 
 [Amazon Parts list](https://www.amazon.com/hz/wishlist/ls/3DN1QNZ95HD8Q?ref_=wl_share&_encoding=UTF8&tag=comdanielpeac-20&linkCode=ur2&linkId=c6eecf3afde5d8af0be0d756e2fa8841&camp=1789&creative=9325)
 
-You will notice the two "ideas" listed on the list above. The MDF board, which is best to buy from your local hardware store. You will want one 4ft x 8ft board, 1/2in thick. You will also want an older monitor you can get cheap from Goodwill pretty easily. Just make sure it is less than 17 inches wide and it has either a VGA or HDMI (even better) port so it can be plugged into the pi using the parts we are buying. Just make sure to get the appropriate cord to fit your monitor. I have a VGA-to-HDMI cord in the above list.
+You will notice the two "ideas" listed on the list above. The MDF board, which is best to buy from your local hardware store. You will want one 4ft x 8ft board, 1/2in thick. You will also want an older monitor you can get cheap from Goodwill pretty easily. Just make sure it is around 17 inches wide and it has a VGA (or HDMI, even better) port so it can be plugged into the pi using the parts we are buying. Just make sure to get the appropriate cord to fit your monitor. I have a VGA-to-HDMI cord in the above list.
 
 ## Cut the board
 
